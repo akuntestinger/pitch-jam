@@ -8,6 +8,9 @@ the same pitch is written on every run.
 import os
 import sys
 
+# The pitch is exactly four lines, one per required beat: Name, Hook,
+# Core loop, Why replay. Each line carries one idea so the whole pitch
+# survives being read aloud in under ten seconds.
 PITCH = """Name: Never Rehearsed
 Hook: Every night a different star fails to show, and you \u2014 the understudy who has never once rehearsed \u2014 must fake their part live while the audience decides whether to cheer or pelt you with tomatoes.
 Core loop: The curtain rises, a cue card flashes your first line, and you pick one of three improvised replies before the spotlight swings to you, while the crowd's mood meter swings with every choice.
